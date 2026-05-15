@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>BJD 球形关节娃娃品牌网站</title>
+    <meta name="description" content="梦幻精致的 BJD 球形关节娃娃品牌网站，提供 1/3、1/4、1/6 娃娃、娃头、妆面服务与服装配件。">
+    <meta name="keywords" content="BJD, 球形关节娃娃, 1/3 娃娃, 1/4 娃娃, 1/6 娃娃, 娃头, 妆面服务, 服装配件">
+
+    <link rel="stylesheet" href="https://unpkg.com/tailwindcss@2.2.19/dist/tailwind.min.css" />
+
+    <link href="https://fonts.googleapis.com/css?family=Work+Sans:200,400,500&display=swap" rel="stylesheet">
+
+    <style>
+        .work-sans {
+            font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        body {
+            background:
+                radial-gradient(circle at top left, rgba(244, 214, 224, 0.5), transparent 32rem),
+                linear-gradient(180deg, #fff8fb 0%, #fbf7f1 48%, #fff 100%);
+        }
+
+        #menu-toggle:checked + #menu {
+            display: block;
+        }
+
+        .hover\:grow {
+            transition: all 0.3s;
+            transform: scale(1);
+        }
+
+        .hover\:grow:hover {
+            transform: scale(1.02);
+        }
+
+        .carousel-open:checked + .carousel-item {
+            position: static;
+            opacity: 100;
+        }
+
+        .carousel-item {
+            -webkit-transition: opacity 0.6s ease-out;
+            transition: opacity 0.6s ease-out;
+        }
+
+        #carousel-1:checked ~ .control-1,
+        #carousel-2:checked ~ .control-2,
+        #carousel-3:checked ~ .control-3 {
+            display: block;
+        }
+
+        .carousel-indicators {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            position: absolute;
+            bottom: 2%;
+            left: 0;
+            right: 0;
+            text-align: center;
+            z-index: 10;
+        }
+
+        #carousel-1:checked ~ .control-1 ~ .carousel-indicators li:nth-child(1) .carousel-bullet,
+        #carousel-2:checked ~ .control-2 ~ .carousel-indicators li:nth-child(2) .carousel-bullet,
+        #carousel-3:checked ~ .control-3 ~ .carousel-indicators li:nth-child(3) .carousel-bullet {
+            color: #7c2d4c;
+        }
+
+        .bjd-hero {
+            background-image:
+                linear-gradient(90deg, rgba(255, 248, 251, 0.92) 0%, rgba(255, 248, 251, 0.76) 42%, rgba(255, 255, 255, 0.12) 100%),
+                url('https://placehold.co/1600x720/f4d6e0/7c2d4c?text=BJD+Doll+Collection');
+        }
+
+        .bjd-card {
+            background: rgba(255, 255, 255, 0.72);
+            border: 1px solid rgba(210, 170, 146, 0.35);
+            box-shadow: 0 18px 42px rgba(124, 45, 76, 0.08);
+        }
+
+        .status-tag {
+            border: 1px solid rgba(124, 45, 76, 0.18);
+            background: rgba(255, 248, 251, 0.82);
+        }
+    </style>
+
+</head>
+
+<body class="text-gray-700 work-sans leading-normal text-base tracking-normal">
+
+    <!--Nav-->
+    <nav id="header" class="w-full z-30 top-0 py-1 bg-white bg-opacity-80 border-b border-pink-100">
+        <div class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 px-6 py-3">
+
+            <label for="menu-toggle" class="cursor-pointer md:hidden block">
+                <svg class="fill-current text-pink-900" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+                    <title>menu</title>
+                    <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"></path>
+                </svg>
+            </label>
+            <input class="hidden" type="checkbox" id="menu-toggle" />
+
+            <div class="hidden md:flex md:items-center md:w-auto w-full order-3 md:order-1" id="menu">
+                <nav>
+                    <ul class="md:flex items-center justify-between text-base text-gray-700 pt-4 md:pt-0">
+                        <li><a class="inline-block no-underline hover:text-pink-900 hover:underline py-2 px-4" href="#store">作品</a></li>
+                        <li><a class="inline-block no-underline hover:text-pink-900 hover:underline py-2 px-4" href="#presale">预售说明</a></li>
+                        <li><a class="inline-block no-underline hover:text-pink-900 hover:underline py-2 px-4" href="#notice">买家须知</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="order-1 md:order-2">
+                <a class="flex items-center tracking-wide no-underline hover:no-underline font-bold text-pink-900 text-xl" href="#">
+                    <svg class="fill-current text-pink-900 mr-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path d="M5,22h14c1.103,0,2-0.897,2-2V9c0-0.553-0.447-1-1-1h-3V7c0-2.757-2.243-5-5-5S7,4.243,7,7v1H4C3.447,8,3,8.447,3,9v11 C3,21.103,3.897,22,5,22z M9,7c0-1.654,1.346-3,3-3s3,1.346,3,3v1H9V7z M5,10h2v2h2v-2h6v2h2v-2h2l0.002,10H5V10z" />
+                    </svg>
+                    LUNE BJD
+                </a>
+            </div>
+
+            <div class="order-2 md:order-3 flex items-center" id="nav-content">
+
+                <a class="inline-block no-underline hover:text-pink-900" href="#contact" aria-label="联系购买">
+                    <svg class="fill-current hover:text-pink-900" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path d="M20 2H4C2.9 2 2 2.9 2 4v18l4-4h14c1.1 0 2-.9 2-2V4C22 2.9 21.1 2 20 2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z" />
+                    </svg>
+                </a>
+
+                <a class="pl-3 inline-block no-underline hover:text-pink-900" href="#store" aria-label="查看作品">
+                    <svg class="fill-current hover:text-pink-900" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path d="M21,7H7.462L5.91,3.586C5.748,3.229,5.392,3,5,3H2v2h2.356L9.09,15.414C9.252,15.771,9.608,16,10,16h8 c0.4,0,0.762-0.238,0.919-0.606l3-7c0.133-0.309,0.101-0.663-0.084-0.944C21.649,7.169,21.336,7,21,7z M17.341,14h-6.697L8.371,9 h11.112L17.341,14z" />
+                        <circle cx="10.5" cy="18.5" r="1.5" />
+                        <circle cx="17.5" cy="18.5" r="1.5" />
+                    </svg>
+                </a>
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="carousel relative container mx-auto" style="max-width:1600px;">
+        <div class="carousel-inner relative overflow-hidden w-full">
+            <!--Slide 1-->
+            <input class="carousel-open" type="radio" id="carousel-1" name="carousel" aria-hidden="true" hidden="" checked="checked">
+            <div class="carousel-item absolute opacity-0" style="height:50vh;">
+                <div class="bjd-hero block h-full w-full mx-auto flex pt-6 md:pt-0 md:items-center bg-cover bg-center">
+
+                    <div class="container mx-auto">
+                        <div class="flex flex-col w-full lg:w-1/2 md:ml-16 items-center md:items-start px-6 tracking-wide">
+                            <p class="text-pink-900 text-sm uppercase tracking-widest mb-3">Limited Resin Art Dolls</p>
+                            <h1 class="text-pink-900 text-3xl md:text-5xl my-2 font-bold leading-tight">BJD 球形关节娃娃品牌网站</h1>
+                            <p class="text-gray-700 text-lg my-4">梦幻、精致、小众收藏品，为每一位娃娃收藏者呈现可被珍藏的角色与故事。</p>
+                            <a class="text-lg inline-block no-underline border-b border-pink-900 leading-relaxed hover:text-pink-700 hover:border-pink-700" href="#store">查看本期作品</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <label for="carousel-3" class="prev control-1 w-10 h-10 ml-2 md:ml-10 absolute cursor-pointer hidden text-3xl font-bold text-pink-900 hover:text-white rounded-full bg-white hover:bg-pink-900 leading-tight text-center z-10 inset-y-0 left-0 my-auto">&#8249;</label>
+            <label for="carousel-2" class="next control-1 w-10 h-10 mr-2 md:mr-10 absolute cursor-pointer hidden text-3xl font-bold text-pink-900 hover:text-white rounded-full bg-white hover:bg-pink-900 leading-tight text-center z-10 inset-y-0 right-0 my-auto">&#8250;</label>
+
+            <!--Slide 2-->
+            <input class="carousel-open" type="radio" id="carousel-2" name="carousel" aria-hidden="true" hidden="">
+            <div class="carousel-item absolute opacity-0 bg-cover bg-right" style="height:50vh;">
+                <div class="block h-full w-full mx-auto flex pt-6 md:pt-0 md:items-center bg-cover bg-center" style="background-image: linear-gradient(90deg, rgba(255,248,251,0.9), rgba(255,255,255,0.2)), url('https://placehold.co/1600x720/efe1d4/7c2d4c?text=Faceup+and+Wig+Styling');">
+
+                    <div class="container mx-auto">
+                        <div class="flex flex-col w-full lg:w-1/2 md:ml-16 items-center md:items-start px-6 tracking-wide">
+                            <p class="text-pink-900 text-sm uppercase tracking-widest mb-3">Custom Faceup</p>
+                            <p class="text-pink-900 text-3xl md:text-4xl my-2 font-bold leading-tight">定制妆面与角色气质</p>
+                            <p class="text-gray-700 text-lg my-4">从眉眼、腮红到唇色层次，让树脂娃娃拥有更完整的灵魂表达。</p>
+                            <a class="text-lg inline-block no-underline border-b border-pink-900 leading-relaxed hover:text-pink-700 hover:border-pink-700" href="#presale">了解预售流程</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <label for="carousel-1" class="prev control-2 w-10 h-10 ml-2 md:ml-10 absolute cursor-pointer hidden text-3xl font-bold text-pink-900 hover:text-white rounded-full bg-white hover:bg-pink-900 leading-tight text-center z-10 inset-y-0 left-0 my-auto">&#8249;</label>
+            <label for="carousel-3" class="next control-2 w-10 h-10 mr-2 md:mr-10 absolute cursor-pointer hidden text-3xl font-bold text-pink-900 hover:text-white rounded-full bg-white hover:bg-pink-900 leading-tight text-center z-10 inset-y-0 right-0 my-auto">&#8250;</label>
+
+            <!--Slide 3-->
+            <input class="carousel-open" type="radio" id="carousel-3" name="carousel" aria-hidden="true" hidden="">
+            <div class="carousel-item absolute opacity-0" style="height:50vh;">
+                <div class="block h-full w-full mx-auto flex pt-6 md:pt-0 md:items-center bg-cover bg-center" style="background-image: linear-gradient(90deg, rgba(255,248,251,0.9), rgba(255,255,255,0.18)), url('https://placehold.co/1600x720/e8d7ee/7c2d4c?text=Miniature+Wardrobe');">
+
+                    <div class="container mx-auto">
+                        <div class="flex flex-col w-full lg:w-1/2 md:ml-16 items-center md:items-start px-6 tracking-wide">
+                            <p class="text-pink-900 text-sm uppercase tracking-widest mb-3">Doll Atelier</p>
+                            <p class="text-pink-900 text-3xl md:text-4xl my-2 font-bold leading-tight">娃头、服装与配件企划</p>
+                            <p class="text-gray-700 text-lg my-4">以轻奢细节与小批量制作，搭建属于收藏者的微缩衣橱。</p>
+                            <a class="text-lg inline-block no-underline border-b border-pink-900 leading-relaxed hover:text-pink-700 hover:border-pink-700" href="#contact">联系客服购买</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <label for="carousel-2" class="prev control-3 w-10 h-10 ml-2 md:ml-10 absolute cursor-pointer hidden text-3xl font-bold text-pink-900 hover:text-white rounded-full bg-white hover:bg-pink-900 leading-tight text-center z-10 inset-y-0 left-0 my-auto">&#8249;</label>
+            <label for="carousel-1" class="next control-3 w-10 h-10 mr-2 md:mr-10 absolute cursor-pointer hidden text-3xl font-bold text-pink-900 hover:text-white rounded-full bg-white hover:bg-pink-900 leading-tight text-center z-10 inset-y-0 right-0 my-auto">&#8250;</label>
+
+            <!-- Add additional indicators for each slide-->
+            <ol class="carousel-indicators">
+                <li class="inline-block mr-3">
+                    <label for="carousel-1" class="carousel-bullet cursor-pointer block text-4xl text-pink-200 hover:text-pink-900">&bull;</label>
+                </li>
+                <li class="inline-block mr-3">
+                    <label for="carousel-2" class="carousel-bullet cursor-pointer block text-4xl text-pink-200 hover:text-pink-900">&bull;</label>
+                </li>
+                <li class="inline-block mr-3">
+                    <label for="carousel-3" class="carousel-bullet cursor-pointer block text-4xl text-pink-200 hover:text-pink-900">&bull;</label>
+                </li>
+            </ol>
+
+        </div>
+    </div>
+
+    <section class="py-10">
+
+        <div class="container mx-auto flex items-center flex-wrap pt-4 pb-12">
+
+            <nav id="store" class="w-full z-30 top-0 px-6 py-1">
+                <div class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 px-2 py-3">
+
+                    <a class="uppercase tracking-wide no-underline hover:no-underline font-bold text-pink-900 text-xl" href="#">
+                        本期作品
+                    </a>
+
+                    <div class="flex flex-wrap items-center text-sm text-gray-600" id="store-nav-content">
+                        <a class="px-3 py-2 no-underline hover:text-pink-900" href="#store">1/3 娃娃</a>
+                        <a class="px-3 py-2 no-underline hover:text-pink-900" href="#store">1/4 娃娃</a>
+                        <a class="px-3 py-2 no-underline hover:text-pink-900" href="#store">1/6 娃娃</a>
+                        <a class="px-3 py-2 no-underline hover:text-pink-900" href="#store">娃头</a>
+                        <a class="px-3 py-2 no-underline hover:text-pink-900" href="#store">妆面服务</a>
+                        <a class="px-3 py-2 no-underline hover:text-pink-900" href="#store">服装配件</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/f4d6e0/7c2d4c?text=1%2F3+BJD+Doll" alt="月眠 1/3 娃娃占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">月眠</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：1/3 女体约 58cm</p>
+                        </div>
+                        <span class="status-tag text-xs text-pink-900 px-2 py-1 rounded-full">预售</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥3,980</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-pink-900 text-white px-4 py-2 hover:bg-pink-800" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/efe1d4/7c2d4c?text=1%2F4+BJD+Doll" alt="雾茶 1/4 娃娃占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">雾茶</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：1/4 女体约 42cm</p>
+                        </div>
+                        <span class="status-tag text-xs text-pink-900 px-2 py-1 rounded-full">现货</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥2,680</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-pink-900 text-white px-4 py-2 hover:bg-pink-800" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/e8d7ee/7c2d4c?text=1%2F6+BJD+Doll" alt="星砂 1/6 娃娃占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">星砂</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：1/6 幼体约 28cm</p>
+                        </div>
+                        <span class="status-tag text-xs text-pink-900 px-2 py-1 rounded-full">预售</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥1,680</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-pink-900 text-white px-4 py-2 hover:bg-pink-800" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/f8e9ef/7c2d4c?text=Doll+Head" alt="白蔷薇 娃头占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">白蔷薇</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：适配 1/4 身体</p>
+                        </div>
+                        <span class="status-tag text-xs text-gray-500 px-2 py-1 rounded-full">售罄</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥880</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-gray-400 text-white px-4 py-2 cursor-not-allowed" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/f4d6e0/7c2d4c?text=Faceup+Service" alt="晨露妆面服务占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">晨露妆面</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：1/6 至 1/3 娃头</p>
+                        </div>
+                        <span class="status-tag text-xs text-pink-900 px-2 py-1 rounded-full">现货</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥520 起</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-pink-900 text-white px-4 py-2 hover:bg-pink-800" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/efe1d4/7c2d4c?text=Doll+Dress" alt="月光礼服服装配件占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">月光礼服</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：1/4 娃衣套装</p>
+                        </div>
+                        <span class="status-tag text-xs text-pink-900 px-2 py-1 rounded-full">预售</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥760</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-pink-900 text-white px-4 py-2 hover:bg-pink-800" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/e8d7ee/7c2d4c?text=1%2F3+BJD+Doll" alt="银庭 1/3 娃娃占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">银庭</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：1/3 男体约 62cm</p>
+                        </div>
+                        <span class="status-tag text-xs text-pink-900 px-2 py-1 rounded-full">预售</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥4,280</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-pink-900 text-white px-4 py-2 hover:bg-pink-800" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/3 xl:w-1/4 p-6 flex flex-col">
+                <div class="bjd-card h-full p-4 flex flex-col">
+                    <a href="#contact">
+                        <img class="hover:grow hover:shadow-lg w-full" src="https://placehold.co/400x400/f8e9ef/7c2d4c?text=Accessories" alt="玫瑰匣服装配件占位图">
+                    </a>
+                    <div class="pt-4 flex items-start justify-between">
+                        <div>
+                            <p class="font-bold text-pink-900">玫瑰匣</p>
+                            <p class="pt-1 text-sm text-gray-500">尺寸：通用配饰套组</p>
+                        </div>
+                        <span class="status-tag text-xs text-pink-900 px-2 py-1 rounded-full">现货</span>
+                    </div>
+                    <p class="pt-3 text-gray-900">¥360</p>
+                    <a class="mt-4 text-center text-sm tracking-wide bg-pink-900 text-white px-4 py-2 hover:bg-pink-800" href="#contact">联系客服购买</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="presale" class="py-10 bg-white bg-opacity-70">
+
+        <div class="container py-8 px-6 mx-auto">
+
+            <a class="uppercase tracking-wide no-underline hover:no-underline font-bold text-pink-900 text-xl mb-8" href="#">
+                预售说明
+            </a>
+
+            <div class="grid md:grid-cols-4 gap-6 mt-8">
+                <div class="bjd-card p-6">
+                    <p class="font-bold text-pink-900 mb-2">预售周期</p>
+                    <p class="text-sm leading-relaxed">BJD 树脂件通常为小批量制作，预售周期约 3 至 6 个月，复杂企划可能延长。</p>
+                </div>
+                <div class="bjd-card p-6">
+                    <p class="font-bold text-pink-900 mb-2">定金</p>
+                    <p class="text-sm leading-relaxed">预售下单需支付定金锁定名额，定金用于排产与材料准备，非质量问题不退。</p>
+                </div>
+                <div class="bjd-card p-6">
+                    <p class="font-bold text-pink-900 mb-2">补款</p>
+                    <p class="text-sm leading-relaxed">作品完成并通过质检后通知补款，补款包括尾款、妆面或配件追加费用。</p>
+                </div>
+                <div class="bjd-card p-6">
+                    <p class="font-bold text-pink-900 mb-2">发货时间</p>
+                    <p class="text-sm leading-relaxed">补款完成后按订单顺序打包发货，发货前会确认收件信息与娃体配置。</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="notice" class="py-10">
+
+        <div class="container py-8 px-6 mx-auto">
+
+            <a class="uppercase tracking-wide no-underline hover:no-underline font-bold text-pink-900 text-xl mb-8" href="#">
+                买家须知
+            </a>
+
+            <div class="mt-8 bjd-card p-8">
+                <p class="mb-4 leading-relaxed">BJD 球形关节娃娃属于手工参与度较高的小众收藏品，树脂肤色、打磨细节、妆面层次、睫毛粘贴、手工服饰缝制等可能存在细微差异。</p>
+                <p class="mb-4 leading-relaxed">屏幕显示、拍摄光线和批次差异会影响颜色观感，请以实物为准。细小分模线、轻微色差、手工妆面纹理不属于严重质量问题。</p>
+                <p class="leading-relaxed">收到作品后请避免高温暴晒、深色衣物长时间贴身穿着，并使用柔软包装与干燥环境保存。</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer id="contact" class="container mx-auto bg-white bg-opacity-80 py-8 border-t border-pink-100">
+        <div class="container flex px-3 py-8">
+            <div class="w-full mx-auto flex flex-wrap">
+                <div class="flex w-full lg:w-1/2">
+                    <div class="px-3 md:px-0">
+                        <h3 class="font-bold text-pink-900">LUNE BJD Atelier</h3>
+                        <p class="py-4 leading-relaxed">
+                            专注原创 BJD 球形关节娃娃、娃头、妆面与微缩衣橱。每一件作品以小批量方式制作，适合收藏、摄影与角色创作。
+                        </p>
+                    </div>
+                </div>
+                <div class="flex w-full lg:w-1/2 lg:justify-end lg:text-right mt-6 md:mt-0">
+                    <div class="px-3 md:px-0">
+                        <h3 class="text-left lg:text-right font-bold text-pink-900">联系方式</h3>
+
+                        <div class="w-full grid grid-cols-1 sm:grid-cols-2 gap-3 py-4 mt-0 text-left">
+                            <p class="border border-pink-100 px-4 py-3 bg-pink-50 bg-opacity-60">微信：LUNE_BJD</p>
+                            <p class="border border-pink-100 px-4 py-3 bg-pink-50 bg-opacity-60">QQ：123456789</p>
+                            <p class="border border-pink-100 px-4 py-3 bg-pink-50 bg-opacity-60">小红书：LUNE 球形关节娃娃</p>
+                            <p class="border border-pink-100 px-4 py-3 bg-pink-50 bg-opacity-60">邮箱：hello@lunebjd.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
